@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --gold1: #FFD700;
+  --gold2: #FFB700;
+}
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Inter, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+}
+.gold-border {
+  border-color: var(--gold1);
+}
+.gold-title {
+  background-image: linear-gradient(to right, var(--gold1), var(--gold2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.gold-card:hover {
+  box-shadow: 0 12px 30px rgba(255, 215, 0, 0.25);
+}
